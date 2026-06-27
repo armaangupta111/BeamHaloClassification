@@ -1,0 +1,61 @@
+BEAM STATE CLASSIFICATION — ML RESULTS SUMMARY
+============================================================
+Dataset: 360 conditions, 13 features
+Train/test split: 80/20, stratified
+Cross-validation: 5-fold stratified
+
+Class distribution:
+  nominal                  : 142 (39.4%)
+  halo_growth              : 111 (30.8%)
+  partial_interception     : 107 (29.7%)
+
+Model                   Test Acc   CV Mean   CV Std
+----------------------------------------------------
+Random Forest             1.0000    0.9972   0.0056
+Gradient Boosting         1.0000    0.9972   0.0056
+SVM                       0.9722    0.9528   0.0258
+k-NN                      0.9028    0.9111   0.0427
+
+Random Forest — per-class report:
+                      precision    recall  f1-score   support
+
+         halo_growth     1.0000    1.0000    1.0000        22
+             nominal     1.0000    1.0000    1.0000        29
+partial_interception     1.0000    1.0000    1.0000        21
+
+            accuracy                         1.0000        72
+           macro avg     1.0000    1.0000    1.0000        72
+        weighted avg     1.0000    1.0000    1.0000        72
+
+Gradient Boosting — per-class report:
+                      precision    recall  f1-score   support
+
+         halo_growth     1.0000    1.0000    1.0000        22
+             nominal     1.0000    1.0000    1.0000        29
+partial_interception     1.0000    1.0000    1.0000        21
+
+            accuracy                         1.0000        72
+           macro avg     1.0000    1.0000    1.0000        72
+        weighted avg     1.0000    1.0000    1.0000        72
+
+SVM — per-class report:
+                      precision    recall  f1-score   support
+
+         halo_growth     0.9545    0.9545    0.9545        22
+             nominal     1.0000    1.0000    1.0000        29
+partial_interception     0.9524    0.9524    0.9524        21
+
+            accuracy                         0.9722        72
+           macro avg     0.9690    0.9690    0.9690        72
+        weighted avg     0.9722    0.9722    0.9722        72
+
+k-NN — per-class report:
+                      precision    recall  f1-score   support
+
+         halo_growth     0.7778    0.9545    0.8571        22
+             nominal     0.9655    0.9655    0.9655        29
+partial_interception     1.0000    0.7619    0.8649        21
+
+            accuracy                         0.9028        72
+           macro avg     0.9144    0.8940    0.8958        72
+        weighted avg     0.9182    0.9028    0.9030        72
